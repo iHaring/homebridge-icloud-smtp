@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.3.10](https://github.com/iHaring/homebridge-icloud-smtp/compare/v1.3.9...v1.3.10) (2026-12-11)
+
+
+### Bug Fixes
+
+* **deps:** bump nodemailer from 10.6.2 to 10.6.4 ([#53](https://github.com/iHaring/homebridge-icloud-smtp/issues/53)) ([532d3a4](https://github.com/iHaring/homebridge-icloud-smtp/commit/532d3a40d5116146366623e43805c83123c6ad99))
+
 ## [1.3.9](https://github.com/iHaring/homebridge-icloud-smtp/compare/v1.3.8...v1.3.9) (2026-12-04)
 
 
