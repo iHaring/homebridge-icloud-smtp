@@ -44,7 +44,7 @@
     "homebridge": "^1.8.0 || ^2.0.0"
   },
   "dependencies": {
-    "nodemailer": "10.6.2"
+    "nodemailer": "10.6.4"
   },
   "funding": {
     "type": "github",
